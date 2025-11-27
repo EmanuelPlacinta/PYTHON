@@ -1,0 +1,4 @@
+x = 1
+while x <13:
+    print(x)
+    x=x+1
